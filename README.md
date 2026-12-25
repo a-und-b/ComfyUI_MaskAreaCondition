@@ -2,8 +2,6 @@
 
 # AB Mask Area Condition: run a detailer only when it helps, for ComfyUI
 
-**Measure how much of the image a mask covers, and switch the workflow on that.**
-
 <br />
 
 [![Star this repo](https://img.shields.io/github/stars/a-und-b/ComfyUI_MaskAreaCondition?style=for-the-badge&logo=github&label=Star&color=yellow)](https://github.com/a-und-b/ComfyUI_MaskAreaCondition/stargazers)
@@ -16,7 +14,8 @@
 
 <br />
 
-![AB Mask Area Condition measures a mask, AB Condition Switch picks one of two texts by the result](example_workflows/ab-mask-area-switch-by-mask-size-preview.png)
+<img src="assets/banner-readme.png" align="top" width="100%" alt="AB Mask Area Condition: Measure how much of the image a mask covers, and switch the workflow on that.">
+<img src="example_workflows/ab-mask-area-switch-by-mask-size-preview.png" align="top" width="100%" alt="AB Mask Area Condition measures a mask, AB Condition Switch picks one of two texts by the result">
 
 ---
 
@@ -88,6 +87,9 @@ Both nodes were called *Mask Area Condition* and *Select Data based on Condition
 - **Quality control:** treat masks that are too small or too large for the next step differently.
 
 ## Changelog
+
+### v1.2.1
+- New banner and icon in the ComfyUI Manager, the Registry and the README; the nodes are unchanged
 
 ### v1.2.0
 - New names and categories: **AB Mask Area Condition** (AB/Mask) and **AB Condition Switch** (AB/Utils); old names stay searchable
